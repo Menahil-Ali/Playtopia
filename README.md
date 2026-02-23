@@ -48,6 +48,6 @@ This project was developed to strengthen understanding of object-oriented progra
 
 
 Contributionrs:
-Ifra Rizwan
-Menahil Ali
+Ifra Rizwan,
+Menahil Ali And
 Maryam Rizwan
